@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# macOS
+.DS_Store
+
+# VASP scratch and large outputs
+WAVECAR
+WAVEDER
+CHG
+CHGCAR
+LOCPOT
+ELFCAR
+PROCAR
+PROOUT
+DOSCAR
+EIGENVAL
+OSZICAR
+IBZKPT
+PCDAT
+XDATCAR
+OUTCAR
+AECCAR0
+AECCAR1
+AECCAR2
+vasprun.xml
+
+# Quantum ESPRESSO and other large XML outputs
+*.xml
+*.wfc*
+*.save/
+*.mix*
+*.dat
+
+# Slurm logs
+slurm-*.out
+slurm-*.err
+*.slurm
+
+# Results scratch. Folder README files stay tracked.
+results/**
+!results/**/
+!results/**/README.md
+!results/README.md
