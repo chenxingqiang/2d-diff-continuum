@@ -12,12 +12,12 @@ from typing import Any
 
 
 def read_afm_wrinkle_morphology(geometry_path: str | Path) -> Any:
-    """从文件路径读取 AFM 褫袋形貌 / 几何。
+    """从文件路径读取 AFM 褶皱形貌 / 几何。
 
     TODO: 在形貌文件格式核对完成后再实现读取。
     """
     raise NotImplementedError(
-        f"TODO: 读取 AFM 褫袋形貌尚未实现：{geometry_path}"
+        f"TODO: 读取 AFM 褶皱形貌尚未实现：{geometry_path}"
     )
 
 
@@ -74,11 +74,11 @@ def evaluate_local_electric_field(
 ) -> Any:
     """局域电场评估钩子。
 
-    通过 / 不通过的判据：实际、较缓褫袋几何上的局域电场强度。
+    通过 / 不通过的判据：实际、较缓褶皱几何上的局域电场强度。
     本函数不计算，也不返回任何场强数字。
     """
     raise NotImplementedError(
-        "TODO: 实际较缓褫袋几何上的局域电场强度评估尚未实现。"
+        "TODO: 实际较缓褶皱几何上的局域电场强度评估尚未实现。"
         "此步骤是问题一的通过 / 不通过关口。"
     )
 
@@ -92,7 +92,7 @@ def main() -> None:
     print("3. write_vasp_inputs 或 write_qe_inputs")
     print("4. submit_job")
     print("5. search_proton_path_neb")
-    print("6. evaluate_local_electric_field（关口：实际较缓褫袋上的局域电场强度）")
+    print("6. evaluate_local_electric_field（关口：实际较缓褶皱上的局域电场强度）")
     raise NotImplementedError(
         "TODO: 问题一电场关口尚未开始，拒绝以占位流程冒充计算结果。"
     )
