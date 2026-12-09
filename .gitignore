@@ -52,3 +52,6 @@ results/**
 !results/**/
 !results/**/README.md
 !results/README.md
+
+# Downloaded replication files. The Zenodo manifest stays tracked.
+datasets/wahab_2023/raw/
