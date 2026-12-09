@@ -1,10 +1,8 @@
 #!/usr/bin/env python3
-"""问题一的脚本骨架。
+"""已废弃的问题一占位。
 
-只定义占位接口，不是生产计算流程。
-不计算退极化 ΔV，不计算溶剂化质子自由能，也不写出任何数值。
-问题一的预注册门槛见 problems/README.md：不少于 90% 的褶皱面积上
-ΔV < 50 meV 则判死。本文件不实现该估计。
+不计算开路电压，不计算势垒，不拟合 SECCM。
+现行问题在 problems/README.md。不要把 P = μ/R 或 50 meV 面积分位当作判据。
 """
 
 from __future__ import annotations
@@ -80,30 +78,21 @@ def evaluate_local_electric_field(
     morphology: Any,
     charge_density: Any | None = None,
 ) -> Any:
-    """退极化电势差的评估钩子。
+    """静电评估钩子。现行口径是未屏蔽的 φ κ，以及它对 ΔG‡ 的差分耦合。
 
-    纸面口径是 ΔV ≃ P h / (ε₀ ε_r)，P = μ / R。
-    预注册门槛：不少于 90% 的褶皱面积上 ΔV < 50 meV 则问题一判死。
-    本函数不计算，也不返回电势或面积分位。
+    本函数不计算，也不返回电压或电流。
     """
     raise NotImplementedError(
-        "TODO: 退极化 ΔV 的纸面估计尚未实现。"
-        "门槛已预注册为不少于 90% 面积上 ΔV < 50 meV 则判死。"
+        "TODO: 未实现。不要用面积分位上的裸 ΔV 判断机制。"
     )
 
 
 def main() -> None:
     """说明预定调用顺序，然后停止。不创建输出文件。"""
-    print("问题一骨架。计算尚未开始，无 ΔV，无质子自由能，无面积分位。")
-    print("预定接口顺序：")
-    print("1. read_afm_wrinkle_morphology")
-    print("2. build_dft_supercell")
-    print("3. write_vasp_inputs 或 write_qe_inputs")
-    print("4. submit_job")
-    print("5. search_proton_path_neb（上游接收 ΔG；此处不计算势垒）")
-    print("6. evaluate_local_electric_field（纸面 ΔV；不少于 90% 面积上 < 50 meV 则判死）")
+    print("废弃占位。无开路电压，无势垒，无 SECCM 拟合。")
+    print("现行口径见 problems/README.md。")
     raise NotImplementedError(
-        "TODO: 问题一尚未开始，拒绝以占位流程冒充计算结果。"
+        "TODO: 旧关口已废弃，拒绝以占位流程冒充计算结果。"
     )
 
 
