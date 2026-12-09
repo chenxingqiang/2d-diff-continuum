@@ -18,4 +18,4 @@ python3 computations/audit/dimensional_flexovoltage.py --phi graphene_quoted_hi
 
 峰顶曲率的符号约定是 κ = ∂²w/∂x²。向上凸起为负。`sweep` 仍输出曲率的绝对值，便于和半径对照。有符号值用 `*_signed_peak_curvature`。
 
-`identifiability.py` 说明：若电势严格等于 φκ，势垒里的曲率系数和电势系数不能分开。独立的电势观测才能把这两列拉开。
+`identifiability.py` 说明：若电势严格等于 φκ，势垒里的曲率系数和电势系数不能分开。单独测到的电势若仍落在截距、应变和曲率张成的空间里，例如 Φ = ε，完整设计矩阵仍然不满秩。

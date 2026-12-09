@@ -1,8 +1,9 @@
-"""应变、曲率与正比于曲率的电势不能分开辨识。
+"""应变、曲率与电势列的可辨识性。
 
 模型是 ΔG‡ = G0 + a ε + b κ + c Φ。
 若 Φ = φ κ 且 φ 为常数，则 b 与 c 只出现在组合 b + c φ 里。
-增加独立的电势观测后，这两列不再成比例。
+单独取得的 Φ 仍可能落在截距、应变和曲率张成的空间里，例如 Φ = ε。
+那时完整设计矩阵的秩仍小于 4。可分开的条件是电势列使这个矩阵满秩。
 """
 
 from __future__ import annotations
@@ -20,17 +21,31 @@ def barrier_jacobian(
     return rows
 
 
+def potential_in_covariate_span(rows: list[list[float]], tol: float = 1e-8) -> bool:
+    """电势列是否已经落在截距、应变和曲率列的张成里。"""
+    if not rows or len(rows[0]) != 4:
+        raise ValueError("设计矩阵需要四列：截距、应变、曲率、电势。")
+    scaled = _scale_columns(rows)
+    covariate_rank = _row_echelon_rank([row[:3] for row in scaled], tol)
+    return _row_echelon_rank(scaled, tol) == covariate_rank
+
+
 def column_scaled_rank(rows: list[list[float]], tol: float = 1e-8) -> int:
     """按列最大绝对值缩放后再做行阶梯，避免曲率与常数项量级差造成假秩。"""
     if not rows:
         return 0
+    return _row_echelon_rank(_scale_columns(rows), tol)
+
+
+def _scale_columns(rows: list[list[float]]) -> list[list[float]]:
+    if not rows:
+        return []
     width = len(rows[0])
     scales = []
     for column in range(width):
         scale = max(abs(row[column]) for row in rows)
         scales.append(scale if scale > 0 else 1.0)
-    scaled = [[row[column] / scales[column] for column in range(width)] for row in rows]
-    return _row_echelon_rank(scaled, tol)
+    return [[row[column] / scales[column] for column in range(width)] for row in rows]
 
 
 def _row_echelon_rank(rows: list[list[float]], tol: float) -> int:

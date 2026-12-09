@@ -32,7 +32,7 @@ F_flux(x) = ∫_{ΔG‡<x} j dA / ∫ j dA
 
 ΔG‡ = G0 + a ε + (b + c φ) κ
 
-b 和 c 不能分开。像素再多也不能解除这个退化。需要独立的电学观测，或能改变 φ 与 κ 关系的实验。最小例子在 `computations/audit/identifiability.py`。
+b 和 c 不能分开。像素再多也不能解除这个退化。单独测到的电势若仍是截距、应变和曲率的线性组合，例如 Φ = ε，也分不开。电势列必须使设计矩阵满秩。最小例子在 `computations/audit/identifiability.py`。
 
 ## 对照与基准
 

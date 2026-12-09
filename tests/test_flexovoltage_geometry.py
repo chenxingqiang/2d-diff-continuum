@@ -12,7 +12,11 @@ from computations.audit.dimensional_flexovoltage import (
     sinusoid_signed_peak_curvature,
     sweep,
 )
-from computations.audit.identifiability import barrier_jacobian, column_scaled_rank
+from computations.audit.identifiability import (
+    barrier_jacobian,
+    column_scaled_rank,
+    potential_in_covariate_span,
+)
 
 
 class GeometryTests(unittest.TestCase):
@@ -58,10 +62,17 @@ class GeometryTests(unittest.TestCase):
     def test_sweep_keeps_every_length_for_every_height(self):
         heights = (0.2e-9, 1e-9, 2e-9, 3e-9, 4e-9, 5e-9)
         lengths = (3e-9, 20e-9, 40e-9, 60e-9, 80e-9, 100e-9)
+        profiles = ("sinusoid", "gaussian_fwhm", "circular_arc")
         rows = sweep((value for value in heights), (value for value in lengths), -0.8e-10)
-        self.assertEqual(len(rows), 6 * 6 * 3)
-        self.assertEqual({row["h_nm"] for row in rows}, {value * 1e9 for value in heights})
-        self.assertEqual({row["L_nm"] for row in rows}, {value * 1e9 for value in lengths})
+        expected = {
+            (profile, height * 1e9, length * 1e9)
+            for profile in profiles
+            for height in heights
+            for length in lengths
+        }
+        observed = [(row["profile"], row["h_nm"], row["L_nm"]) for row in rows]
+        self.assertEqual(set(observed), expected)
+        self.assertEqual(len(observed), len(expected))
 
     def test_upward_bump_has_negative_peak_curvature(self):
         self.assertLess(sinusoid_signed_peak_curvature(2e-9, 20e-9), 0)
@@ -80,6 +91,13 @@ class GeometryTests(unittest.TestCase):
         ]
         coupled = barrier_jacobian(samples, phi)
         self.assertEqual(column_scaled_rank(coupled), 3)
+        self.assertTrue(potential_in_covariate_span(coupled))
+        proportional_to_strain = barrier_jacobian(
+            [(strain, curvature, strain) for strain, curvature, _ in samples],
+            phi,
+        )
+        self.assertLess(column_scaled_rank(proportional_to_strain), 4)
+        self.assertTrue(potential_in_covariate_span(proportional_to_strain))
         independent = barrier_jacobian(
             [
                 (0.0, 1.0e8, 0.02),
@@ -90,6 +108,7 @@ class GeometryTests(unittest.TestCase):
             phi,
         )
         self.assertEqual(column_scaled_rank(independent), 4)
+        self.assertFalse(potential_in_covariate_span(independent))
 
 
 if __name__ == "__main__":
