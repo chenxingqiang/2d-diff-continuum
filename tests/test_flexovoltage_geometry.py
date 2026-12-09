@@ -5,10 +5,14 @@ import unittest
 
 from computations.audit.dimensional_flexovoltage import (
     circular_arc_curvature,
+    circular_arc_signed_peak_curvature,
     gaussian_peak_curvature,
     open_circuit_flexovoltage,
     sinusoid_peak_curvature,
+    sinusoid_signed_peak_curvature,
+    sweep,
 )
+from computations.audit.identifiability import barrier_jacobian, column_scaled_rank
 
 
 class GeometryTests(unittest.TestCase):
@@ -50,6 +54,42 @@ class GeometryTests(unittest.TestCase):
     def test_rejects_nonpositive_length(self):
         with self.assertRaises(ValueError):
             sinusoid_peak_curvature(1e-9, 0.0)
+
+    def test_sweep_keeps_every_length_for_every_height(self):
+        heights = (0.2e-9, 1e-9, 2e-9, 3e-9, 4e-9, 5e-9)
+        lengths = (3e-9, 20e-9, 40e-9, 60e-9, 80e-9, 100e-9)
+        rows = sweep((value for value in heights), (value for value in lengths), -0.8e-10)
+        self.assertEqual(len(rows), 6 * 6 * 3)
+        self.assertEqual({row["h_nm"] for row in rows}, {value * 1e9 for value in heights})
+        self.assertEqual({row["L_nm"] for row in rows}, {value * 1e9 for value in lengths})
+
+    def test_upward_bump_has_negative_peak_curvature(self):
+        self.assertLess(sinusoid_signed_peak_curvature(2e-9, 20e-9), 0)
+        self.assertAlmostEqual(
+            circular_arc_signed_peak_curvature(2e-9, 20e-9),
+            -circular_arc_curvature(2e-9, 20e-9),
+        )
+
+    def test_flexovoltage_collinear_with_curvature_is_rank_deficient(self):
+        phi = -0.9e-10
+        samples = [
+            (0.0, 1.0e8, None),
+            (0.02, 2.0e8, None),
+            (0.04, 4.0e8, None),
+            (0.01, 8.0e8, None),
+        ]
+        coupled = barrier_jacobian(samples, phi)
+        self.assertEqual(column_scaled_rank(coupled), 3)
+        independent = barrier_jacobian(
+            [
+                (0.0, 1.0e8, 0.02),
+                (0.02, 2.0e8, -0.01),
+                (0.04, 4.0e8, 0.03),
+                (0.01, 8.0e8, 0.0),
+            ],
+            phi,
+        )
+        self.assertEqual(column_scaled_rank(independent), 4)
 
 
 if __name__ == "__main__":

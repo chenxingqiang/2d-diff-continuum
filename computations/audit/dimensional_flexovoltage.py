@@ -57,14 +57,31 @@ PROFILES: dict[str, Callable[[float, float], float]] = {
 }
 
 
+def sinusoid_signed_peak_curvature(height_m: float, wavelength_m: float) -> float:
+    """峰顶 κ = ∂²w/∂x²。w = h cos(2πx/L) 向上凸起时为负。"""
+    return -sinusoid_peak_curvature(height_m, wavelength_m)
+
+
+def gaussian_signed_peak_curvature(height_m: float, fwhm_m: float) -> float:
+    """峰顶 κ = ∂²w/∂x²。半高宽剖面向上凸起时为负。"""
+    return -gaussian_peak_curvature(height_m, fwhm_m)
+
+
+def circular_arc_signed_peak_curvature(height_m: float, chord_m: float) -> float:
+    """峰顶 κ = ∂²w/∂x²。圆拱向上凸起时为负，绝对值仍是 8h/(L²+4h²)。"""
+    return -circular_arc_curvature(height_m, chord_m)
+
+
 def sweep(
     heights_m: Iterable[float],
     lengths_m: Iterable[float],
     phi_v_m: float,
 ) -> list[dict[str, float | str]]:
+    height_values = tuple(heights_m)
+    length_values = tuple(lengths_m)
     rows: list[dict[str, float | str]] = []
-    for height in heights_m:
-        for length in lengths_m:
+    for height in height_values:
+        for length in length_values:
             for name, curvature_of in PROFILES.items():
                 curvature = curvature_of(height, length)
                 rows.append(

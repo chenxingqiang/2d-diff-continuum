@@ -14,4 +14,8 @@
 python3 computations/audit/dimensional_flexovoltage.py --phi graphene_quoted_hi
 ```
 
-标准输出是 CSV。不要把该表抄进 `results/` 当作测量。
+标准输出是 CSV。不要把该表抄进 `results/` 当作测量。扫描会先把高度和横向尺度收成元组，避免生成器在内层循环被耗尽。
+
+峰顶曲率的符号约定是 κ = ∂²w/∂x²。向上凸起为负。`sweep` 仍输出曲率的绝对值，便于和半径对照。有符号值用 `*_signed_peak_curvature`。
+
+`identifiability.py` 说明：若电势严格等于 φκ，势垒里的曲率系数和电势系数不能分开。独立的电势观测才能把这两列拉开。
