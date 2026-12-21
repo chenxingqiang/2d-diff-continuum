@@ -31,7 +31,7 @@
 
 | ID | 状态 | 任务 |
 |----|------|------|
-| B21 | pending | 缓褶皱（R>10 nm）KPFM 功函数文献 |
+| B21 | done | 缓褶皱（R>10 nm）KPFM 功函数文献 → `literature/notes/B21-kpfm-slow-wrinkle.md` |
 | B22 | done | Gouy-Chapman-Stern + flexo 在 2D 膜上的计算 → `literature/notes/B22-flexo-screening-electrolyte.md` |
 | B23 | pending | Tong 2026 电势传递与质子势垒是否在同一模型 |
 | B24 | pending | Springolo 表与实验 φ 的系统偏差综述 |
