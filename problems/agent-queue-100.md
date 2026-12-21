@@ -55,7 +55,7 @@
 | C37 | pending | Nature Comm 2024 剪切褶皱 λ–κ 反演的可辨识性分析文献 |
 | C38 | pending | npj 2026 褶皱增强弯曲刚度能否单独用于 SECCM 解释 |
 | C39 | done | AFM-only vs AFM+压痕 vs AFM+共振的三模态 Fisher 矩阵先例 → `literature/notes/C39-identifiability-seccm.md` |
-| C40 | pending | 张力主导 vs 脱层 blister 在 Wahab 数据上的判别文献 |
+| C40 | done | 张力主导 vs 脱层 blister 在 Wahab 数据上的判别文献 → `literature/notes/C40-blister-vs-tension.md` |
 | C41 | pending | Helfrich κ vs D=Eh³/12 在反演中的混用率 |
 | C42 | done | 可微 FvK 反问题 2025–2026 中 **2D 膜** 的实例 → `literature/notes/C42-diff-fvk-2d.md` |
 | C43 | pending | JAX-FEM 是否用于膜而非块体超弹性 |
