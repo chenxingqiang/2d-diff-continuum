@@ -1,6 +1,6 @@
 # E84：SECCM 质子电流图 × AFM 连续介质/FEM 力学反演
 
-日期：2026-12-21。对应 `problems/agent-queue-100.md` 中 E84。这是一次定向检索，不是穷尽文献。
+日期：2026-12-21。对应代理队列任务 E84。这是一次定向检索，不是穷尽文献。
 
 ## 问题界定
 
@@ -82,7 +82,6 @@ Nature 2023 满足「发现共配准现象」，**不满足**上述反演与模�
 
 ## 7. 相关仓库路径
 
-- 问题队列：E84，`problems/agent-queue-100.md`
-- 突破口汇总：`problems/breakthrough-scan.md`
+- 突破口汇总（若分支含 `problems/breakthrough-scan.md`）：文献缺口清单
 - 数据 caution：`datasets/wahab_2023/README.md`
 - 方法停止标准：`problems/README.md`
