@@ -22,7 +22,7 @@
 
 **对标文献**：Wahab et al., *Nature* 620, 782–786 (2023)（仓库 `literature/nature-2023-wahab.md`）用 **AFM 黏附/形貌 + SECCM**，**未做 KPFM**；其褶皱几何属于本笔记的缓褶皱带。
 
-**显式排除（尺度对话用，非 B21 主文献）**：Iyengar et al., *Adv. Mater.* 2026（仓库 `literature/advmat-2026-graphene-nanowrinkle.md`）AFM 去卷积顶点 **R ~ 1–2 nm**、高度 6–8 nm，属**亚纳米曲率 / 量子轨道 flexo** 平台（队列 **B25**），**不能**用 \(\Delta V=\phi/R\) 的缓褶皱标度直接与 Wahab 宽度数十纳米的脊_substitute_。
+**显式排除（尺度对话用，非 B21 主文献）**：Iyengar et al., *Adv. Mater.* 2026（仓库 `literature/advmat-2026-graphene-nanowrinkle.md`）AFM 去卷积顶点 **R ~ 1–2 nm**、高度 6–8 nm，属**亚纳米曲率 / 量子轨道 flexo** 平台（队列 **B25**），**不能**用 \(\Delta V=\phi/R\) 的缓褶皱标度直接与 Wahab 宽度数十纳米的脊一一替代。
 
 ---
 
