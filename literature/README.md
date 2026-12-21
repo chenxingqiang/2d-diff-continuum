@@ -1,14 +1,25 @@
 # literature
 
-只记录已打开来源、能核对题名与 DOI 的笔记。
+只记录已打开来源、能核对题名的笔记。全文没打开的，只写摘要里有的句子。页面上没有 DOI 的，不补 DOI。
 
 已放入：
 
 - `nature-2023-wahab.md`
 - `nature-2024-tong.md`
+- `jpcl-2026-wang-corrugated-graphene.md`
+- `jpcc-2026-neighbor-atoms.md`
+- `aplenergy-2026-substituted-graphene.md`
+- `acsnano-2025-aimd-proton-screening.md`
+- `natcommun-2025-hydrogenation.md`
+- `natcommun-2026-twisted-bilayer.md`
+- `natcommun-2026-potential-transmission.md`
+- `prl-2021-springolo-flexovoltage.md`
+- `acsnano-2026-sublattice-flexoelectricity.md`
+- `advmat-2026-graphene-nanowrinkle.md`
+- `acsami-2026-cri3-nonlinear.md`
 
-2026 年 Wang, Wu & Hu 关于 corrugated graphene 上应变与曲率竞争的 *J. Phys. Chem. Lett.* 论文，以及 2D flexovoltage 系数的具体页码，在打开全文并核对 DOI 之前不写入。评估转述的 φ 量级只出现在 `computations/audit/`，并标明未钉文献。
+审计脚本里的 φ 区间仍未与 Springolo 表对齐，见 `prl-2021-springolo-flexovoltage.md` 与队列项 D68。问题三的矫顽场实验值仍未放入。
 
-问题三的矫顽场实验值同样未放入。
+代理检索笔记放在 `literature/notes/`（例如 `A04-convex-concave.md`、`E84-seccm-mechanics-joint.md`）。
 
-代理队列检索笔记：`literature/notes/`（如 `B22-flexo-screening-electrolyte.md`、`C42-diff-fvk-2d.md`）。
+突破口检索写在 `problems/breakthrough-scan.md`。那是文献缺口，不是计算结果。

@@ -33,6 +33,6 @@
 
 ## 当前状态
 
-文献锚点已写入 Wahab et al. 2023 与 Tong et al. 2024。单卡 A100 小时区间仍是原先议定的规划估计，不因问题改写而改成新的实测。跨模态反演和 SECCM 拟合都还没有开始。
+文献笔记已写入 `literature/`，包括 Wahab 2023、Tong 2024、2026 年褶皱质子势垒摘要与 flexovoltage 原文表。百条代理队列见 `problems/agent-queue-100.md`；子代理检索笔记在 `literature/notes/`。突破口检索见 `problems/breakthrough-scan.md`。审计脚本里的 φ 区间仍与 Springolo 表不一致（队列 D68）。单卡 A100 小时区间仍是原先议定的规划估计，不因问题改写而改成新的实测。跨模态反演和 SECCM 拟合都还没有开始。
 
 本仓库为私人研究仓库。规划数字不是新的测量。
