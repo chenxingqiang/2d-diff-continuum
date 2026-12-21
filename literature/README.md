@@ -20,4 +20,10 @@
 
 审计脚本里的 φ 区间仍未找到原文，见 `prl-2021-springolo-flexovoltage.md`。问题三的矫顽场实验值仍未放入。
 
+代理检索笔记放在 `literature/notes/`（例如 `A04-convex-concave.md`）。
+
+代理队列笔记目录：`literature/notes/`（如 `A16-isotope-wrinkle-kie.md`）。
+
 突破口检索写在 `problems/breakthrough-scan.md`。那是文献缺口，不是计算结果。
+
+竞赛/生态位类短笔记在 `literature/notes/`（例如 E84）。
