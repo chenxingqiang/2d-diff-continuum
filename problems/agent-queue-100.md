@@ -88,7 +88,7 @@
 | D65 | pending | APL Energy 2026 的正式 DOI |
 | D66 | pending | Nat Commun 扭转双层 2026 的 DOI |
 | D67 | pending | ORNL 页面误标日期（2017 vs 2026）写入文献警告 |
-| D68 | pending | 审计脚本 φ 预设改为 Springolo 表 |
+| D68 | done | 审计脚本 φ 预设改为 Springolo 表 → `computations/audit/dimensional_flexovoltage.py` |
 | D69 | pending | 合成 benchmark：Φ=ε 退化 toy 数据文档化 |
 | D70 | pending | Phase 1 benchmark 目录结构草案 |
 
