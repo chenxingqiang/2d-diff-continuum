@@ -7,7 +7,7 @@
 | ID | 状态 | 任务 |
 |----|------|------|
 | A01 | done | hBN 褶皱/ripple 的第一性原理质子势垒（非石墨烯） → `literature/notes/A01-hbn-wrinkle-proton.md` |
-| A02 | pending | hBN 与 graphene 同几何下曲率符号对照的计算或实验 |
+| A02 | done | hBN 与 graphene 同几何下曲率符号对照的计算或实验 → `literature/notes/A02-hbn-graphene-curvature-sign.md` |
 | A03 | done | SECCM 与 AFM 共配准的公开数据（Zenodo 7930090 以外） → `literature/notes/A03-seccm-afm-coregister.md` |
 | A04 | done | 凸/凹曲率对氢化 vs 穿膜电流的同一器件测量 |
 | A05 | pending | 溶剂化质子 ΔG‡ 穿过起伏 graphene（非层间水 AIMD） |
