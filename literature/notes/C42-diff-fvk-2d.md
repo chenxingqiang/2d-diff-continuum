@@ -149,7 +149,7 @@
 
 1. **published 2025–2026**：**端到端 AD** 穿过 **FvK 平衡** + **悬空二维材料实验**（多模态或 bulge）联合识别 **σ(x)、Et、κ** 的论文——**未见**。  
 2. **SECCM + FvK 联合拟合**（队列 E84）——**未见**。  
-3. **褶皱石墨烯** 上复用 npj 2024 **抛物线静挠度假设** 的误差分析——**未见** 专门 Follow-up（C36 仍开放）。  
+3. **褶皱石墨烯** 上复用 npj 2024 **抛物线静挠度假设** 的误差分析——**未见** 专门 Follow-up；适用边界见 `literature/notes/C36-sarafraz-wrinkle-inverse.md`（C36 done）。  
 4. 将 **jaxdiffmodal** 或 **EML 2026 PINN-FvK** 直接用于 **本仓库 Wahab 类形貌** 的验证文献——**未见**。
 
 ---
