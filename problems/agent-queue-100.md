@@ -12,7 +12,7 @@
 | A04 | done | 凸/凹曲率对氢化 vs 穿膜电流的同一器件测量 |
 | A05 | done | 溶剂化质子 ΔG‡ 穿过起伏 graphene（非层间水 AIMD） → `literature/notes/A05-solvated-corrugated-graphene.md` |
 | A06 | done | MLIP/NNP 在 **弯曲** 晶格上的质子势垒 → `literature/notes/A06-mlip-wrinkle-proton.md` |
-| A07 | pending | Wang 2026 全文中的逐环势垒表是否公开 |
+| A07 | done | Wang 2026 全文中的逐环势垒表是否公开 → `literature/notes/A07-jpcl-ring-barriers.md` |
 | A08 | done | 邻位原子模型 + 局部曲率是否已有联合论文 → `literature/notes/A08-neighbor-curvature-joint.md` |
 | A09 | pending | 声子重整化是否用于解释褶皱质子（非 κ 标度） |
 | A10 | pending | 双层/扭转与单层褶皱质子在同一综述中的缺口 |
