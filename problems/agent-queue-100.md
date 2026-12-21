@@ -10,7 +10,7 @@
 | A02 | done | hBN 与 graphene 同几何下曲率符号对照的计算或实验 → `literature/notes/A02-hbn-graphene-curvature-sign.md` |
 | A03 | done | SECCM 与 AFM 共配准的公开数据（Zenodo 7930090 以外） → `literature/notes/A03-seccm-afm-coregister.md` |
 | A04 | done | 凸/凹曲率对氢化 vs 穿膜电流的同一器件测量 |
-| A05 | pending | 溶剂化质子 ΔG‡ 穿过起伏 graphene（非层间水 AIMD） |
+| A05 | done | 溶剂化质子 ΔG‡ 穿过起伏 graphene（非层间水 AIMD） → `literature/notes/A05-solvated-corrugated-graphene.md` |
 | A06 | done | MLIP/NNP 在 **弯曲** 晶格上的质子势垒 → `literature/notes/A06-mlip-wrinkle-proton.md` |
 | A07 | pending | Wang 2026 全文中的逐环势垒表是否公开 |
 | A08 | pending | 邻位原子模型 + 局部曲率是否已有联合论文 |
@@ -51,7 +51,7 @@
 
 | ID | 状态 | 任务 |
 |----|------|------|
-| C36 | pending | Sarafraz 2024 鼓膜应力反演方法是否适用于褶皱 |
+| C36 | done | Sarafraz 2024 鼓膜应力反演方法是否适用于褶皱 → `literature/notes/C36-sarafraz-wrinkle-inverse.md` |
 | C37 | pending | Nature Comm 2024 剪切褶皱 λ–κ 反演的可辨识性分析文献 |
 | C38 | pending | npj 2026 褶皱增强弯曲刚度能否单独用于 SECCM 解释 |
 | C39 | done | AFM-only vs AFM+压痕 vs AFM+共振的三模态 Fisher 矩阵先例 → `literature/notes/C39-identifiability-seccm.md` |
