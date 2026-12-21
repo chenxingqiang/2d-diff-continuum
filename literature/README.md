@@ -11,4 +11,4 @@
 
 问题三的矫顽场实验值同样未放入。
 
-代理队列检索笔记：`literature/notes/`（如 `A16-isotope-wrinkle-kie.md`）。
+代理队列检索笔记：`literature/notes/`（如 `B22-flexo-screening-electrolyte.md`）。
