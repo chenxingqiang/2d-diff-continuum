@@ -13,7 +13,7 @@
 | A05 | done | 溶剂化质子 ΔG‡ 穿过起伏 graphene（非层间水 AIMD） → `literature/notes/A05-solvated-corrugated-graphene.md` |
 | A06 | done | MLIP/NNP 在 **弯曲** 晶格上的质子势垒 → `literature/notes/A06-mlip-wrinkle-proton.md` |
 | A07 | pending | Wang 2026 全文中的逐环势垒表是否公开 |
-| A08 | pending | 邻位原子模型 + 局部曲率是否已有联合论文 |
+| A08 | done | 邻位原子模型 + 局部曲率是否已有联合论文 → `literature/notes/A08-neighbor-curvature-joint.md` |
 | A09 | pending | 声子重整化是否用于解释褶皱质子（非 κ 标度） |
 | A10 | pending | 双层/扭转与单层褶皱质子在同一综述中的缺口 |
 | A11 | pending | CVD 晶界 DFT 与褶皱应变 DFT 的分离模拟 |
@@ -87,7 +87,7 @@
 | D64 | pending | JPCC 2026 neighbor-atoms 全文作者与图表 |
 | D65 | pending | APL Energy 2026 的正式 DOI |
 | D66 | pending | Nat Commun 扭转双层 2026 的 DOI |
-| D67 | done | ORNL 页面误标日期（2017 vs 2026）写入文献警告 |
+| D67 | done | ORNL 页面误标日期（2017 vs 2026）写入文献警告 → `literature/notes/D67-ornl-date-warning.md` |
 | D68 | done | 审计脚本 φ 预设改为 Springolo 表 → `computations/audit/dimensional_flexovoltage.py` |
 | D69 | pending | 合成 benchmark：Φ=ε 退化 toy 数据文档化 |
 | D70 | pending | Phase 1 benchmark 目录结构草案 |
@@ -137,6 +137,6 @@
 Cursor Cloud **不能**在同一轮对话里真开 100 个并行云代理；本仓库用队列 + 每批约 **10** 个 `Task` 子代理做文献/数据检索。
 
 - **第 1 批（已完成笔记）**：`A01, A03, A04, A06, A16, B22, C39, C42, D56, E84`
-- **第 2 批（已拉起）**：`A02, A05, A07, A08, B21, C36, C40, D67, D68, F87`
+- **第 2 批**：已完成 `D67, D68`；笔记/脚本进行中或已落盘见队列各行状态（含 `A02`, `F87` 等）
 
 其余留在 `pending`，按批执行。子代理应在分支 `cursor/agent-queue-100-2ea7` 上提交 `literature/notes/` 或 `problems/` 更新并 push。
