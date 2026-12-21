@@ -109,18 +109,19 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="未屏蔽 flexovoltage 量纲扫描")
     parser.add_argument("--heights-nm", default="0.2:5:6")
     parser.add_argument("--lengths-nm", default="3:100:6")
-    parser.add_argument("--phi", default="graphene_quoted_hi", choices=[
-        "graphene_quoted_lo",
-        "graphene_quoted_hi",
-        "hbn_quoted_lo",
-        "hbn_quoted_hi",
-    ])
+    parser.add_argument(
+        "--phi",
+        default="graphene_springolo",
+        choices=[
+            "graphene_springolo",
+            "hbn_springolo",
+        ],
+        help="Springolo 表 1 开路系数（见 literature/prl-2021-springolo-flexovoltage.md）",
+    )
     args = parser.parse_args()
     phi_table = {
-        "graphene_quoted_lo": PHI_PRESETS_V_M["graphene_quoted"][0],
-        "graphene_quoted_hi": PHI_PRESETS_V_M["graphene_quoted"][1],
-        "hbn_quoted_lo": PHI_PRESETS_V_M["hbn_quoted"][0],
-        "hbn_quoted_hi": PHI_PRESETS_V_M["hbn_quoted"][1],
+        "graphene_springolo": PHI_PRESETS_V_M["graphene_quoted"][0],
+        "hbn_springolo": PHI_PRESETS_V_M["hbn_quoted"][0],
     }
     print("# unscreened open-circuit ΔV=φκ；不是质子势垒，不是 SECCM 拟合。")
     print("profile,h_nm,L_nm,kappa_per_nm,R_nm,delta_v_mV")
