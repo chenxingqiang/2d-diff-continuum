@@ -87,7 +87,7 @@
 | D64 | pending | JPCC 2026 neighbor-atoms 全文作者与图表 |
 | D65 | pending | APL Energy 2026 的正式 DOI |
 | D66 | pending | Nat Commun 扭转双层 2026 的 DOI |
-| D67 | pending | ORNL 页面误标日期（2017 vs 2026）写入文献警告 |
+| D67 | done | ORNL 页面误标日期（2017 vs 2026）写入文献警告 |
 | D68 | done | 审计脚本 φ 预设改为 Springolo 表 → `computations/audit/dimensional_flexovoltage.py` |
 | D69 | pending | 合成 benchmark：Φ=ε 退化 toy 数据文档化 |
 | D70 | pending | Phase 1 benchmark 目录结构草案 |
@@ -117,7 +117,7 @@
 | ID | 状态 | 任务 |
 |----|------|------|
 | F86 | pending | 用 Zenodo 图估计是否可做设备级划分 |
-| F87 | pending | 纸面：仅 h/L 扫描 + Springolo φ 的 ΔV 图 |
+| F87 | done | 纸面：仅 h/L 扫描 + Springolo φ 的 ΔV 图 → `computations/audit/h_over_L_springolo_gate.py`、`problems/F87-h-over-L-springolo-delta-v-gate.md` |
 | F88 | pending | 纸面：JPCL 竞争项 toy ΔG‡(ε,κ) 非单调示例 |
 | F89 | pending | 列一个最小 DFT 锚点列表（应变，凸，凹，平） |
 | F90 | pending | MLIP 候选：MACE/NequIP 是否用于质子 |
