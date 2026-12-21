@@ -124,7 +124,7 @@
 | F91 | pending | 孔隙替换 vs 几何：哪个 confounder 更大（文献观点） |
 | F92 | pending | 温度效应：质子 SECCM 是否需变温数据 |
 | F93 | pending | 氘代只改氢化不改穿膜的判别实验设计 |
-| F94 | pending | KPFM 与 SECCM 同扫描区域技术综述 |
+| F94 | pending | KPFM 与 SECCM 同扫描区域技术综述（质子线缺口陈述见 B21） |
 | F95 | pending | 曲率不确定性传播到 M0/M1/M2 的解析 toy |
 | F96 | pending | 是否需要 gate 作为第三观测模态 |
 | F97 | pending | 开源 SECCM 模拟软件盘点 |
