@@ -109,7 +109,7 @@
 | E81 | pending | Embryo mechanics cartography 方法细节 |
 | E82 | pending | Piezo1 膜张力纳米管方法 |
 | E83 | pending | 可复用标题候选：identifiability-aware multimodal inference |
-| E84 | done | 竞争对手：是否已有 SECCCM+FvK 联合拟合 → `literature/notes/E84-seccm-mechanics-joint.md` |
+| E84 | done | 竞争对手：是否已有 SECCM+FvK 联合拟合 → `literature/notes/E84-seccm-mechanics-joint.md` |
 | E85 | pending | Graphamine 2025 是否与质子膜竞争同一叙事 |
 
 ## F. 快速实验/计算关口（86–100）
