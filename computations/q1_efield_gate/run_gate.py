@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""问题一电场关口的脚本骨架。
+"""已废弃的问题一占位。
 
-只定义占位接口，不是生产计算流程。
-不读取真实电荷密度，不写出数值，也不报告电场强度。
+不计算开路电压，不计算势垒，不拟合 SECCM。
+现行问题在 problems/README.md。不要把 P = μ/R 或 50 meV 面积分位当作判据。
 """
 
 from __future__ import annotations
@@ -62,9 +62,15 @@ def submit_job(workdir: str | Path, scheduler_hook: str | None = None) -> None:
 
 
 def search_proton_path_neb(cell: Any, workdir: str | Path) -> Any:
-    """质子路径 / NEB 搜索接口占位。"""
+    """质子路径接口占位。
+
+    穿膜与沿面 / Grotthuss 尚未区分。
+    溶剂化质子自由能属于上游 MLIP 加显式水；本仓库只接收 ΔG(ε, κ)。
+    此处不实现真空 NEB，也不返回势垒。
+    """
     raise NotImplementedError(
-        f"TODO: 质子路径与 NEB 搜索尚未实现，工作目录占位：{workdir}"
+        "TODO: 质子路径尚未区分穿膜与沿面 / Grotthuss。"
+        f"不在本仓库计算势垒。工作目录占位：{workdir}"
     )
 
 
@@ -72,29 +78,21 @@ def evaluate_local_electric_field(
     morphology: Any,
     charge_density: Any | None = None,
 ) -> Any:
-    """局域电场评估钩子。
+    """静电评估钩子。现行口径是未屏蔽的 φ κ，以及它对 ΔG‡ 的差分耦合。
 
-    通过 / 不通过的判据：实际、较缓褶皱几何上的局域电场强度。
-    本函数不计算，也不返回任何场强数字。
+    本函数不计算，也不返回电压或电流。
     """
     raise NotImplementedError(
-        "TODO: 实际较缓褶皱几何上的局域电场强度评估尚未实现。"
-        "此步骤是问题一的通过 / 不通过关口。"
+        "TODO: 未实现。不要用面积分位上的裸 ΔV 判断机制。"
     )
 
 
 def main() -> None:
     """说明预定调用顺序，然后停止。不创建输出文件。"""
-    print("问题一电场关口：脚本骨架。计算尚未开始，无数值输出。")
-    print("预定接口顺序：")
-    print("1. read_afm_wrinkle_morphology")
-    print("2. build_dft_supercell")
-    print("3. write_vasp_inputs 或 write_qe_inputs")
-    print("4. submit_job")
-    print("5. search_proton_path_neb")
-    print("6. evaluate_local_electric_field（关口：实际较缓褶皱上的局域电场强度）")
+    print("废弃占位。无开路电压，无势垒，无 SECCM 拟合。")
+    print("现行口径见 problems/README.md。")
     raise NotImplementedError(
-        "TODO: 问题一电场关口尚未开始，拒绝以占位流程冒充计算结果。"
+        "TODO: 旧关口已废弃，拒绝以占位流程冒充计算结果。"
     )
 
 

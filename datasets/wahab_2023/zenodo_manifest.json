@@ -1,0 +1,122 @@
+{
+  "title": "Replication Data for: Proton transport through nanoscale corrugations in two-dimensional crystals",
+  "doi": "10.5281/zenodo.7930090",
+  "record_url": "https://zenodo.org/records/7930090",
+  "note": "md5 来自 Zenodo API。sha256 为空表示本仓库没有下载文件本体，因此没有本地哈希。",
+  "files": [
+    {
+      "key": "Fig2b_SECCM_ImageData.xlsx",
+      "size": 15803,
+      "md5": "024ba93fd86887222f4c1b1c2069a2bd",
+      "sha256": null
+    },
+    {
+      "key": "Fig2h_raw_current_data.xlsx",
+      "size": 50855,
+      "md5": "9302eb31c07207ee5422a52935b68ebf",
+      "sha256": null
+    },
+    {
+      "key": "Fig2h_inset_raw_current_data.xlsx",
+      "size": 10542,
+      "md5": "1a2132389284c2a495eea73fd1ba2ff9",
+      "sha256": null
+    },
+    {
+      "key": "Fig2g_theory_plot.xlsx",
+      "size": 10213,
+      "md5": "0b49af63ba8b7a39812bf06f7436323c",
+      "sha256": null
+    },
+    {
+      "key": "Fig2f_AFM_adhesionMap.txt",
+      "size": 11419557,
+      "md5": "9f3b3f2465839f8b4ce611f71b6f97a5",
+      "sha256": null
+    },
+    {
+      "key": "Fig2f_AFM_adhesionMap.asc",
+      "size": 24002043,
+      "md5": "e458af9dc4f87614c02d177ccccdba6a",
+      "sha256": null
+    },
+    {
+      "key": "Fig2e_SECCM_ImageData.xlsx",
+      "size": 26151,
+      "md5": "8e6d06da18815ebf39ed06ac0d0f2c4a",
+      "sha256": null
+    },
+    {
+      "key": "Fig2d_AFM_adhesionMap.txt",
+      "size": 2854952,
+      "md5": "4284da7d1d6bccadffa4c172a5cb2871",
+      "sha256": null
+    },
+    {
+      "key": "Fig2d_AFM_adhesionMap.asc",
+      "size": 6001286,
+      "md5": "e7ebc0fe2a7824f2cf3a9a3b2db4f358",
+      "sha256": null
+    },
+    {
+      "key": "Fig2c_AFM_adhesionMap.txt",
+      "size": 2854878,
+      "md5": "37682a5436ecba6cd6d0889fad6d1a12",
+      "sha256": null
+    },
+    {
+      "key": "Fig2c_AFM_adhesionMap.asc",
+      "size": 6001555,
+      "md5": "81b9a82ad9abf26da035d201ffcb2259",
+      "sha256": null
+    },
+    {
+      "key": "Fig2a_SECCM_ImageData.xlsx",
+      "size": 17421,
+      "md5": "3c5073deddf8e957aa8be637029bc0b0",
+      "sha256": null
+    },
+    {
+      "key": "Fig1g_raw_current_data.xlsx",
+      "size": 45464,
+      "md5": "b88a1a840e9daa5d42b2b8859f4610f9",
+      "sha256": null
+    },
+    {
+      "key": "Fig1f_raw_current_data.xlsx",
+      "size": 48691,
+      "md5": "f354246afb8481c9145370f56f0457c3",
+      "sha256": null
+    },
+    {
+      "key": "Fig1e_Steady_State_SECCM_Current_Plot.xlsx",
+      "size": 10558,
+      "md5": "94dc3ad257b391c1b7174bf3e97970c3",
+      "sha256": null
+    },
+    {
+      "key": "Fig1d_SECCM_ImageData.xlsx",
+      "size": 25646,
+      "md5": "36cf16829e4d47dc23645dfa8d246977",
+      "sha256": null
+    },
+    {
+      "key": "Fig1a_AFMTopography.xlsx",
+      "size": 6309546,
+      "md5": "0fa00b0d6208dd5e6118ba94dddad891",
+      "sha256": null
+    },
+    {
+      "key": "Fig1a_AFMTopography.txt",
+      "size": 12240437,
+      "md5": "4aa4794c42c06336a5ff2522c6689b34",
+      "sha256": null
+    },
+    {
+      "key": "Fig1a_AFMTopography.asc",
+      "size": 20598578,
+      "md5": "4fdaba017e67c593f29d4a7d90e8b500",
+      "sha256": null
+    }
+  ]
+}
