@@ -18,6 +18,8 @@
 - `advmat-2026-graphene-nanowrinkle.md`
 - `acsami-2026-cri3-nonlinear.md`
 
-审计脚本里的 φ 区间仍未找到原文，见 `prl-2021-springolo-flexovoltage.md`。问题三的矫顽场实验值仍未放入。
+审计脚本里的 φ 区间仍未与 Springolo 表对齐，见 `prl-2021-springolo-flexovoltage.md` 与队列项 D68。问题三的矫顽场实验值仍未放入。
+
+代理检索笔记放在 `literature/notes/`（例如 `A04-convex-concave.md`、`E84-seccm-mechanics-joint.md`）。机构站 **页面日期勿信** 例见 `literature/notes/D67-ornl-date-warning.md`（JPCC 2017，`10.1021/acs.jpcc.7b08152`）。
 
 突破口检索写在 `problems/breakthrough-scan.md`。那是文献缺口，不是计算结果。

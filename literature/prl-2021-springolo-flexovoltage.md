@@ -15,4 +15,4 @@
 
 1 nV·m = 10 V·Å，所以上述合计分别约为 −1.134 V·Å 和 −2.009 V·Å。这是未屏蔽的开路电压系数，不是质子势垒。
 
-`computations/audit/dimensional_flexovoltage.py` 里的石墨烯 −0.80 至 −0.96 V·Å、hBN −1.46 至 −1.74 V·Å，和这张表不一致。那两组区间仍未找到原文，不能改写成这张表的数字，也不能继续当作已核对系数。
+`computations/audit/dimensional_flexovoltage.py` 与 F87 关口脚本 `h_over_L_springolo_gate.py` 的 φ 预设已按上表合计写入（未屏蔽开路系数）。实验 φ 与 Springolo 表的系统偏差仍待队列 B24 综述；**不等于**现场 SECCM 有效电势。

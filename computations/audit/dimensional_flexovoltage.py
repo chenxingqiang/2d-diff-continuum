@@ -2,8 +2,8 @@
 """裸 open-circuit flexovoltage 的量纲审计。
 
 ΔV_flexo = φ κ 只是未屏蔽的开路电压，不是质子势垒变化。
-φ 的两套区间来自 2026-12-09 评估转述的第一性原理量级，
-尚未在 literature/ 钉到具体论文页码，不能写成已核实材料常数。
+φ 预设取自 Springolo et al., Phys. Rev. Lett. 127, 216801 (2021) 预印本表 1
+（见 literature/prl-2021-springolo-flexovoltage.md）：开路系数，未屏蔽。
 """
 
 from __future__ import annotations
@@ -13,11 +13,11 @@ import math
 from collections.abc import Callable, Iterable
 
 
-# 评估转述：graphene 约 -0.8 到 -0.96 V·Å；hBN 约 -1.46 到 -1.74 V·Å。
-# 1 V·Å = 1e-10 V·m。待文献钉死前只作量纲扫描。
+# Springolo 表 1 合计（nV·m → V·Å，1 nV·m = 10 V·Å）：石墨烯 −1.134、hBN −2.009。
+# 存为 V·m：1 V·Å = 1e-10 V·m。未屏蔽开路系数，非质子势垒。
 PHI_PRESETS_V_M: dict[str, tuple[float, float]] = {
-    "graphene_quoted": (-0.96e-10, -0.80e-10),
-    "hbn_quoted": (-1.74e-10, -1.46e-10),
+    "graphene_quoted": (-1.134e-10, -1.134e-10),
+    "hbn_quoted": (-2.009e-10, -2.009e-10),
 }
 
 
@@ -109,18 +109,19 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="未屏蔽 flexovoltage 量纲扫描")
     parser.add_argument("--heights-nm", default="0.2:5:6")
     parser.add_argument("--lengths-nm", default="3:100:6")
-    parser.add_argument("--phi", default="graphene_quoted_hi", choices=[
-        "graphene_quoted_lo",
-        "graphene_quoted_hi",
-        "hbn_quoted_lo",
-        "hbn_quoted_hi",
-    ])
+    parser.add_argument(
+        "--phi",
+        default="graphene_springolo",
+        choices=[
+            "graphene_springolo",
+            "hbn_springolo",
+        ],
+        help="Springolo 表 1 开路系数（见 literature/prl-2021-springolo-flexovoltage.md）",
+    )
     args = parser.parse_args()
     phi_table = {
-        "graphene_quoted_lo": PHI_PRESETS_V_M["graphene_quoted"][0],
-        "graphene_quoted_hi": PHI_PRESETS_V_M["graphene_quoted"][1],
-        "hbn_quoted_lo": PHI_PRESETS_V_M["hbn_quoted"][0],
-        "hbn_quoted_hi": PHI_PRESETS_V_M["hbn_quoted"][1],
+        "graphene_springolo": PHI_PRESETS_V_M["graphene_quoted"][0],
+        "hbn_springolo": PHI_PRESETS_V_M["hbn_quoted"][0],
     }
     print("# unscreened open-circuit ΔV=φκ；不是质子势垒，不是 SECCM 拟合。")
     print("profile,h_nm,L_nm,kappa_per_nm,R_nm,delta_v_mV")
